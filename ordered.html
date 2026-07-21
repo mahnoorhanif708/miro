@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="order-form">
+        <div class="order-details">
+            <div class="customer-detail">
+                <h1>Customer Details</h1>
+                <div class="customer-input">
+
+                
+                <input type="text" placeholder="First Name">
+                <input type="text" placeholder="Last Name">
+                <input type="email" placeholder="Email">
+                <input type="tel" placeholder="Phone">
+            </div>
+            </div>
+            <div class="address">
+                <h1>Delivery Address</h1>
+                <div class="address-input">
+
+                <input type="text" placeholder="Street Address">
+                <input type="text" placeholder="Apartment,suit,etc (optional)">
+                <input type="text" placeholder="select province">
+                <input type="text" placeholder="select city">
+                <input type="text" placeholder="Postal code">
+                <textarea placeholder="order-notes (optional)"></textarea>
+                </div>
+            </div>
+            <div class="payment">
+                <h1>Payment method</h1>
+
+                <label>
+                    <input type="radio" name="payment"> Cash on Delivery
+                </label>
+
+                <label>
+                    <input type="radio" name="payment"> Bank Deposit
+                </label>
+            </div>
+        </div>
+        <div class="order-items">
+            <h1>Order Item</h1>
+            <div class="panadol-tablet">
+                <div class="tablet-img">
+                    <img src="image/panadol.png" alt="">
+                </div>
+                <div class="tablet-cont">
+                    <h3>Panadol Tablet 500mg</h3>
+                    <p>Qty:1</p>
+                    <P>Rs.250</P>
+                </div>
+            </div>
+            <div class="summary">
+                <h1>Order Summary </h1>
+                <p>
+                    subtotal:Rs.250
+                </p>
+                <p>Shipping:Rs.250</p>
+                <div class="total">
+                    <h2>Total:Rs.500</h2>
+                </div>
+                <div class="button-1">
+                    <button class="complete">
+                        complete order
+                    </button>
+                    <p>or</p>
+                    <button class="whatsapp">order via whatsapp</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+
+</html>
